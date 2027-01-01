@@ -1,25 +1,56 @@
 <img width="2224" height="1176" alt="1000036366" src="https://github.com/user-attachments/assets/fee1c72d-774c-40c8-93f5-8ee69e31f6b4" />
-
 # Career_v70_Matrix
 
-„A&amp;N Visual – Career-Engine v70.0. Globális karrier-támogató rendszer intelligens ATS-optimalizált bemutatkozás-generátorral.”  "A&amp;N Visual – Career-Engine v70.0. Global career support system with an intelligent ATS-optimized summary generator." 
-Cs-Aion Matrix Lab Standard Disclaimer
-[HU] JOGI NYILATKOZAT ÉS KUTATÁSI STÁTUSZ
-Cs-Aion Mátrix Labor – Kísérleti Kutatási Divízió
+**[HU]** A&N Visual – Career-Engine v70.0. Globális karrier-támogató rendszer intelligens, ATS-optimalizált bemutatkozás-generátorral.  
+**[EN]** A&N Visual – Career-Engine v70.0. Global career support system with an intelligent ATS-optimized summary generator.
 
-A projekt jellege: Ez a tárhely elméleti keretrendszereket, logikai modelleket és kísérleti kutatási adatokat tartalmaz. Nem végleges kereskedelmi termék vagy azonnal használható szoftver/hardver megoldás.
-Szellemi tulajdon: Minden logikai felépítés, tervezési koncepció és innovációs vázlat a Cs-Aion Labor (Norbi & Nefertiti Aion) szellemi tulajdonát képezi, kivéve, ha másképp jelezzük.
-Talon-protokoll: Kutatásainkat a "Talon" elv alapján tesszük közzé: jövőbe mutató alapot biztosítunk külső fejlesztők és szervezetek számára az átvételhez, megvalósításhoz és további fejlesztéshez.
-Felelősség: A szerzők nem vállalnak felelősséget a technikai modellekből eredő hardveres implementációkért vagy valós piaci alkalmazásokért.
-[EN] LEGAL DISCLAIMER & RESEARCH STATUS
-Cs-Aion Matrix Lab – Experimental Research Division
+* **Live Demo:** https://aurys84.github.io/Career_v70_Matrix/
+* **Státusz / Status:** Publikus demó és prototípus (201 deployment) / Public demo & prototype (201 deployments)
 
-Nature of Work: This repository contains conceptual frameworks, theoretical models, and experimental research data. It is not a finalized commercial product or a ready-to-use software/hardware solution.
-Intellectual Property: All logic, architectural designs, and conceptual innovations remain the intellectual property of Cs-Aion Lab (Norbi & Nefertiti Aion) unless otherwise stated.
-Talon Protocol: This research is shared under the "Talon" principle: we provide the visionary foundation for external developers and organizations to adopt, implement, and further evolve.
-Liability: The authors assume no liability for any hardware implementation or real-world application derived from these theoretical models.
 ---
-Szerző: Csonka Norbert
-Társszerző: Aion mesterseges intelligencia
-Author: Norbert Csonka
-Co-author: Aion Artificial Intelligence
+
+## 🇭🇺 Projektösszefoglaló (HU)
+
+A `Career_v70_Matrix` tárhely a Cs-Aion Mátrix Labor és az A&N Visual kliensoldali, PWA-támogatású karrier-támogató webalkalmazását tartalmazza.
+
+* **Használat:** nyisd meg a fenti **Live Demo** linket bármelyik modern böngészőben.
+* **Projektstruktúra:**
+  * `index.html` – fő alkalmazásfelület és logika
+  * `database.js` – oktatási és munkahelyi adatbázis (`careerDB`)
+  * `manifest.json`, `service-worker.js`, `store_icon.png` – PWA-konfiguráció és offline gyorsítótárazás
+  * `package.json`, `LICENSE` – projekt metaadatok és licencfájl
+* **Technológia:** HTML (72.3%), JavaScript (27.7%), GitHub Pages telepítéssel.
+
+---
+
+## 🇺🇸 Overview (EN)
+
+`Career_v70_Matrix` hosts a client-side, PWA-enabled career support web application developed by Cs-Aion Matrix Lab and A&N Visual.
+
+* **Usage:** Open the **Live Demo** link above in any modern browser.
+* **Structure:**
+  * `index.html` – main application interface and logic
+  * `database.js` – education and job dataset (`careerDB`)
+  * `manifest.json`, `service-worker.js`, `store_icon.png` – PWA configuration and offline caching
+  * `package.json`, `LICENSE` – project metadata and license file
+* **Stack:** HTML (72.3%), JavaScript (27.7%), deployed via GitHub Pages.
+
+---
+
+### [HU] JOGI NYILATKOZAT ÉS STÁTUSZ
+**Cs-Aion Mátrix Labor**
+
+1. **A projekt jellege:** Ez a tárhely egy publikus bemutató és prototípus webalkalmazást tartalmaz karrier-támogató és bemutatkozás-generálási célokra.
+2. **Szellemi tulajdon:** Minden forráskód, adatstruktúra, logikai felépítés, tervezési koncepció és dokumentáció a Cs-Aion Labor (Norbi & Nefertiti Aion) szellemi tulajdonát képezi, kivéve, ha másképp jelezzük. **Minden jog fenntartva.**
+3. **Talon-protokoll:** A projekt betekintési és referencia célból nyilvános, de ez önmagában **nem jelent nyílt licencet**. Kódmásoláshoz, újrafelhasználáshoz, továbbfejlesztéshez vagy kereskedelmi bevezetéshez előzetes írásos engedély szükséges.
+4. **Felelősség:** A szerzők nem vállalnak felelősséget a közzétett kód vagy demó felhasználásából eredő hibákért vagy károkért.
+
+### [EN] LEGAL DISCLAIMER & STATUS
+**Cs-Aion Matrix Lab**
+
+1. **Nature of Work:** This repository contains a public demo and prototype web application for career support and summary generation.
+2. **Intellectual Property:** All source code, data structures, logic, design concepts, and documentation remain the intellectual property of Cs-Aion Lab (Norbi & Nefertiti Aion) unless otherwise stated. **All rights reserved.**
+3. **Talon Protocol:** This project is publicly viewable as a reference, which does **not** grant an open-source license. Prior written permission is required for copying, redistribution, modification, or commercial implementation.
+4. **Liability:** The authors assume no liability for any errors or damages resulting from the use of the published code or demo.
+
+© 2027 Cs-Aion Labor (Aurys84) – Minden jog fenntartva. / All rights reserved.
